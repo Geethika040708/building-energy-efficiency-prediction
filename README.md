@@ -1,90 +1,94 @@
-# 🏠 Building Energy Efficiency Prediction
+🏠 Building Energy Efficiency Prediction
 
-### Turning Building Design Data into Energy Predictions
+Smarter Building Design Through Machine Learning
 
-An end-to-end Machine Learning project that predicts **Heating Load and Cooling Load** using building design characteristics.
+An end-to-end Machine Learning project that predicts Heating Load and Cooling Load using building design characteristics.
 
-\<p align="center">   \<a href="[https://building-energy-efficiency-prediction-nrbixwgpwubnkqeb9uvsbb.streamlit.app/](https://building-energy-efficiency-prediction-nrbixwgpwubnkqeb9uvsbb.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Explore_Live_App-Click_Here-FF4B4B?style=for-the-badge](https://img.shields.io/badge/🚀_Explore_Live_App-Click_Here-FF4B4B?style=for-the-badge)" alt="Live Application"/>   \</a> \</p>
+""Live Demo" (https://img.shields.io/badge/🚀_LIVE_DEMO-Try_the_Application-FF4B4B?style=for-the-badge)" (https://building-energy-efficiency-prediction-nrbixwgpwubnkqeb9uvsbb.streamlit.app/)
 
 ---
 
-## 💡 About the Project
+🌟 Project Overview
 
-How do building design features influence energy requirements?
+Building design influences energy requirements. This project uses Machine Learning to analyse architectural characteristics and predict the heating and cooling loads of a building.
 
-This project explores that question using Machine Learning. By analysing architectural characteristics, the model predicts the heating and cooling loads of a building.
+Objective: Understand how building design affects energy demand through data-driven predictions.
 
-## 📊 Dataset
+📊 Dataset
 
-**UCI Energy Efficiency Dataset**
+UCI Energy Efficiency Dataset
 
-| Dataset Details         | Information |
-| ----------------------- | ----------: |
-| Building configurations |         768 |
-| Input features          |           8 |
-| Prediction targets      |           2 |
-| Task                    |  Regression |
+Dataset Information| Details
+Building configurations| 768
+Input features| 8
+Target variables| 2
+Problem type| Regression
 
-🔗 [View Dataset](https://archive.ics.uci.edu/dataset/242/energy+efficiency)
+Input Features: Relative Compactness, Surface Area, Wall Area, Roof Area, Overall Height, Orientation, Glazing Area and Glazing Area Distribution.
 
-## ⚙️ Machine Learning Workflow
+Prediction Targets: Heating Load and Cooling Load.
 
-```text
-Dataset
-   ↓
+"Explore the Original Dataset" (https://archive.ics.uci.edu/dataset/242/energy+efficiency)
+
+⚙️ Project Workflow
+
+Dataset Collection
+       ↓
 Data Preprocessing
-   ↓
+       ↓
 Exploratory Data Analysis
-   ↓
+       ↓
 Model Training
-   ↓
+       ↓
 Model Evaluation
-   ↓
-Best Model Selection
-   ↓
+       ↓
+Model Comparison
+       ↓
+Random Forest Selection
+       ↓
 Streamlit Deployment
-   ↓
-Energy Load Prediction
-```
+       ↓
+Heating & Cooling Predictions
 
-## 🤖 Models Implemented
+🤖 Machine Learning Models
 
-| Model                   | Purpose               |
-| ----------------------- | --------------------- |
-| Linear Regression       | Baseline prediction   |
-| Decision Tree Regressor | Tree-based prediction |
-| Random Forest Regressor | Final selected model  |
+Algorithm| Purpose
+Linear Regression| Baseline model
+Decision Tree Regressor| Tree-based model
+Random Forest Regressor| Final selected model
 
-Models were compared using **MAE, RMSE and R² Score**. Random Forest achieved the best overall results among the models tested.
+Evaluation Metrics: MAE, RMSE and R² Score.
 
-## ✨ Key Features
+Random Forest achieved the strongest overall performance among the tested models.
 
-- Predicts both heating and cooling loads.
-- Analyses building design characteristics.
-- Compares three machine learning algorithms.
-- Includes model evaluation and feature importance analysis.
-- Provides an interactive web application for predictions.
+✨ Key Highlights
 
-## 🛠️ Tech Stack
+- Data cleaning and exploratory analysis.
+- Visualisation and feature correlation analysis.
+- Training and comparison of three regression models.
+- Feature importance analysis.
+- Actual vs. predicted visualisation.
+- Interactive web-based predictions.
 
+🛠️ Technologies Used
 
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+"NumPy" (https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+"Scikit-learn" (https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+"Streamlit" (https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
+🚀 Live Application
 
-\
-
-
-## 🌐 Live Application
-
-Enter building design details and get predictions for:
+Enter building design characteristics and get predictions for:
 
 - 🔥 Heating Load
 - ❄️ Cooling Load
 
-[**🚀 Launch the Building Energy Prediction App**](https://building-energy-efficiency-prediction-nrbixwgpwubnkqeb9uvsbb.streamlit.app/)
+"Launch the Live Application →" (https://building-energy-efficiency-prediction-nrbixwgpwubnkqeb9uvsbb.streamlit.app/)
 
-## 💻 Run Locally
+💻 Run Locally
 
-```bash
 git clone https://github.com/Geethika040708/building-energy-efficiency-prediction.git
 
 cd building-energy-efficiency-prediction
@@ -92,11 +96,9 @@ cd building-energy-efficiency-prediction
 pip install -r requirements.txt
 
 streamlit run app.py
-```
 
-## 📁 Project Structure
+📂 Project Structure
 
-```text
 building-energy-efficiency-prediction/
 │
 ├── app.py
@@ -104,17 +106,17 @@ building-energy-efficiency-prediction/
 ├── model_files/
 │   ├── energy_efficiency_model.pkl
 │   └── feature_names.pkl
+│
 └── README.md
-```
 
-## 🎯 Outcome
+🎯 Project Outcome
 
-Successfully developed and deployed a machine learning application that predicts building heating and cooling loads from design characteristics.
+Developed and deployed an interactive Machine Learning application that predicts building heating and cooling loads using architectural design characteristics.
 
 ---
 
-\<p align="center">
-&#x20; \<b>👩‍💻 Developed by Geethika\</b>\<br/>
-&#x20; Winter Series 2026 | ACE – AI & ML\<br/>\<br/>
-&#x20; ⭐ Thanks for exploring my project!
-\</p>
+👩‍💻 Developed by Geethika
+
+Winter Series 2026 | ACE – AI & ML
+
+Learning through data. Building with intelligence.
