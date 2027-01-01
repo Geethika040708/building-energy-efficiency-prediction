@@ -195,6 +195,13 @@ Successfully developed and deployed an end-to-end Machine Learning application t
 
 The project demonstrates how **data analysis, machine learning and web deployment** can come together to solve a practical prediction problem.
 
+## 🖥️ Application Preview
+
+### Home Page
+![Application Home Page](screenshots/home.png)
+
+### Prediction Results
+![Prediction Results](screenshots/prediction.png)
 ---
 
 ## 👩‍💻 ABOUT THE DEVELOPER
