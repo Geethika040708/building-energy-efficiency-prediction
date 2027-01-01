@@ -198,11 +198,10 @@ The project demonstrates how **data analysis, machine learning and web deploymen
 ## 🖥️ Application Preview
 
 ### Home Page
-![Application Home Page](screenshots/home.png)
+![Application Home Page](Screenshots/home.png)
 
 ### Prediction Results
-![Prediction Results](screenshots/prediction.png)
----
+![Prediction Results](Screenshots/prediction.png)
 
 ## 👩‍💻 ABOUT THE DEVELOPER
 
